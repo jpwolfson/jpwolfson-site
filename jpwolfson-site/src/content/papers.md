@@ -12,7 +12,7 @@ permalink: /papers/
 <p class="section-label">Publications</p>
 
 1. [Essential dimension relative to branched covers of degree at most n](https://academic.oup.com/imrn/article-abstract/doi/10.1093/imrn/rnag288/9121652?utm_source=authortollfreelink&utm_campaign=imrn&utm_medium=email) (with [Benson Farb](http://www.math.uchicago.edu/~farb/)). *International Mathematics Research Notices,* vol. 2026, no. 22, rnag288.
-2. [Lie's Third Theorem for Lie $\infty$-algebras](<>) (with [Chris Rogers](<>)), *Advances in Mathematics, to appear.*
+2. [Lie's Third Theorem for Lie $\infty$-algebras](https://doi.org/10.1016/j.aim.2026.111263) (with [Chris Rogers](<>)), *Advances in Mathematics,* vol. 503, part C, 2026, 111263.
 3. [Correctness, Artificial Intelligence, and the Epistemic Value of Proof](https://arxiv.org/abs/2602.12463) (with [Jim Weatherall](https://jamesowenweatherall.com/)), *Journal for the Philosophy of Mathematics, to appear.*
 4. [On Simplicial Principal Bundles in Descent Categories.](https://arxiv.org/abs/2305.01630) *Homotopical Methods in Geometry and Physics (Getzler 60th Birthday Volume),* Contemporary Mathematics, vol. 841, 2026, AMS, pp. 275–289*.*
 5. [Essential Dimension via Prismatic Cohomology](https://projecteuclid.org/journals/duke-mathematical-journal/volume-173/issue-15/Essential-dimension-via-prismatic-cohomology/10.1215/00127094-2023-0071.full) (with [Benson Farb](http://www.math.uchicago.edu/~farb/) and [Mark Kisin](http://www.math.harvard.edu/~kisin/)), *Duke Mathematical Journal,* vol. 173, 2024, no. 15, pp. 3059–3106.
