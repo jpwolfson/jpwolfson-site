@@ -9,16 +9,17 @@ permalink: /working-group/
 
 * [Reginald Anderson](https://sites.google.com/site/reginaldcwanderson/home)
 * [Trent Lucas](https://trent-lucas.github.io/)
+* [Jas Singh](https://www.math.ucla.edu/~jas/)
 
 <h2>Current Graduate Advisees</h2>
 
 * Nawal Baydoun (Advanced 2025, PhD expected 2027)
 * [Cody Morrin](https://sites.google.com/uci.edu/codymorrin) (Advanced 2024, PhD expected 2027)
-* [Suhasiny Naik](https://sites.google.com/view/suhasiny) (Advanced 2025, PhD expected 2027)
+* [Suhasiny Naik](https://sites.google.com/view/suhasiny) (Advanced 2025, PhD expected 2028)
 * Tyler Perkins (PhD expected 2029)
 * [Sireesh Vinnakota](https://sireeshvinnakota.github.io/) (Advanced 2025, PhD expected 2028)
 * Aurora Vogel (PhD expected 2028)
-* [Yuxiang Yao](https://sites.google.com/view/yuxiangyao/home?authuser=0) (Advanced 2024, PhD expected 2026)
+* [Yuxiang Yao](https://sites.google.com/view/yuxiangyao/home?authuser=0) (Advanced 2024, PhD expected 2027)
 
 <h2>Current Graduate Members</h2>
 
